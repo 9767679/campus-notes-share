@@ -1,0 +1,3 @@
+node_modules/
+server/campus_notes.db
+.DS_Store
